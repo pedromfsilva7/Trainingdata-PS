@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-11-29T02:40:13.453213",
+    "last_updated": "2026-11-29T10:59:58.639473",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.112"
@@ -133,7 +133,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": 18.4
+        "value": 23.0
       }
     },
     "signal_summary": {
@@ -169,10 +169,10 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 24.17,
-      "atl": 5.8,
-      "tsb": 18.37,
-      "ramp_rate": -3.03,
+      "ctl": 23.02,
+      "atl": 0.03,
+      "tsb": 22.99,
+      "ramp_rate": -4.18,
       "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
@@ -420,7 +420,7 @@
           "race_proximity": null,
           "next_week_load": null,
           "plan_coverage_current_week": 0.0,
-          "plan_coverage_next_week": 6.0
+          "plan_coverage_next_week": 7.0
         },
         "data_quality": "good",
         "stream_agreement": null
@@ -453,7 +453,7 @@
     "p_max": 1111,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-11-29T02:40:13.452377",
+    "calculation_timestamp": "2026-11-29T10:59:58.637267",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 0,
@@ -784,13 +784,13 @@
       "name": "IntervalCoach - Fat Max Endurance",
       "type": "WORKOUT",
       "sport_type": "Ride",
-      "planned_tss": 53,
-      "duration_hours": 1.3,
-      "duration_formatted": "1h18m",
+      "planned_tss": 41,
+      "duration_hours": 1.0,
+      "duration_formatted": "1h",
       "workout_summary": null,
       "has_terrain": false,
       "start_time": "09:00",
-      "description": "Warmup\n- Hey Pedromfsilva7! Ready for your Fat Max challenge? 9m ramp 45-75% 85rpm\n\nMain Set\n- Low 85rpm 21m 63% 85rpm\n- Settle In 85rpm 21m 63-68% 85rpm\n- Cruise 88rpm 21m 63-68% 88rpm\n\nCooldown\n- Excellent work, Pedromfsilva7! Recover well 6m ramp 65-45%\n\n[Weekly Plan - Build \u00b7 type:enduranceFatMax]"
+      "description": "Warmup\n- Hey Pedromfsilva7! Ready for your Fat Max challenge? 7m ramp 45-75% 85rpm\n\nMain Set\n- Low 85rpm 16m 63% 85rpm\n- Settle In 85rpm 16m 63-68% 85rpm\n- Cruise 88rpm 16m 63-68% 88rpm\n\nCooldown\n- Excellent work, Pedromfsilva7! Recover well 5m ramp 65-45%\n\n[Weekly Plan - Build \u00b7 type:enduranceFatMax]"
     },
     {
       "id": 158927350,
@@ -807,18 +807,32 @@
       "description": "Upper Body & Back\n\nUpper back, shoulders and trunk for posture on the bike and arm drive on the run\n\n1. Single-Arm Dumbbell Row: 3 sets \u00d7 8-10 reps each side (Hand and knee on a bench, pull the elbow to the hip, no twisting) [Rest: 60 sec]\n2. Push-ups: 3 sets \u00d7 8-12 reps (Modify on knees if needed) [Rest: 60 sec]\n3. Band Face Pull: 3 sets \u00d7 12-15 reps (Band at face height, pull towards the eyes with elbows high, squeeze the shoulder blades) [Rest: 45 sec]\n4. Pallof Press: 3 sets \u00d7 10 reps each side (Band at chest height, press and hold, resist rotation) [Rest: 30 sec]\n5. Farmers Carry: 3 sets \u00d7 40 sec (Heavy dumbbells at your sides, walk tall with shoulders down and back) [Rest: 60 sec]\n6. Prone Y-T-W Raises: 2 sets \u00d7 8 reps each position (Lie face down, light weights or bodyweight) [Rest: 30 sec]\n7. Back Extension: 2 sets \u00d7 12 reps (Slow and controlled, stop when your body is in a straight line) [Rest: 30 sec]\n8. Open Book Rotation: 2 sets \u00d7 8 reps each side (Lie on your side with knees bent, open the top arm and follow it with your eyes) [Rest: 15 sec]\n\nBuild phase: increase weight, lower reps (6-10) for strength gains.\n\n[Duration: ~40 min]\n[Exercises \u00b7 singleArmRow 3x8-10 side rest 60 sec \u00b7 pushUps 3x8-12 rest 60 sec \u00b7 bandFacePull 3x12-15 rest 45 sec \u00b7 pallofPress 3x10 side rest 30 sec \u00b7 farmersCarry 3x40 sec rest 60 sec \u00b7 ytwRaises 2x8 rest 30 sec \u00b7 backExtension 2x12 rest 30 sec \u00b7 openBook 2x8 side rest 15 sec]\n\n[Weekly Plan - Build \u00b7 type:upper-body-endurance-athlete \u00b7 v:1]"
     },
     {
+      "id": 161872042,
+      "date": "2026-12-03",
+      "name": "IntervalCoach - Cyclist Strength",
+      "type": "WORKOUT",
+      "sport_type": "WeightTraining",
+      "planned_tss": 8,
+      "duration_hours": 0.67,
+      "duration_formatted": "40m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "09:00",
+      "description": "Cyclist Strength\n\nLeg power and core stability for cycling performance\n\n1. Squat: 4 sets \u00d7 8-10 reps (Heavy if available, focus on power) [Rest: 90 sec]\n2. Leg Press (or Wall Sit): 3 sets \u00d7 12 reps (or 3 x 45 sec) [Rest: 60 sec]\n3. Romanian Deadlift: 3 sets \u00d7 10 reps (Focus on hamstrings) [Rest: 60 sec]\n4. Single Leg Press or Lunge: 3 sets \u00d7 10 reps each leg (Address imbalances) [Rest: 45 sec]\n5. Plank: 3 sets \u00d7 60 sec [Rest: 30 sec]\n6. Back Extension: 3 sets \u00d7 12 reps (For aero position endurance) [Rest: 30 sec]\n\nBuild phase: increase weight, lower reps (6-10) for strength gains.\n\n[Duration: ~40 min]\n[Exercises \u00b7 squat 4x8-10 rest 90 sec \u00b7 legPress 3x12 rest 60 sec \u00b7 romanianDeadlift 3x10 rest 60 sec \u00b7 singleLegPress 3x10 side rest 45 sec \u00b7 plank 3x60 sec rest 30 sec \u00b7 backExtension 3x12 rest 30 sec]\n\n[Weekly Plan - Build \u00b7 type:cyclist-specific \u00b7 v:1]"
+    },
+    {
       "id": 143390655,
       "date": "2026-12-04",
       "name": "IntervalCoach - Endurance Strength Blocks",
       "type": "WORKOUT",
       "sport_type": "Ride",
-      "planned_tss": 67,
-      "duration_hours": 1.32,
-      "duration_formatted": "1h19m",
+      "planned_tss": 39,
+      "duration_hours": 0.79,
+      "duration_formatted": "47m20s",
       "workout_summary": null,
       "has_terrain": false,
       "start_time": "09:00",
-      "description": "Warmup\n- Hey Pedromfsilva7! Endurance and strength await 9m ramp 45-75% 85rpm\n\nMain Set\n- Endurance 88rpm 23m 65-75% 88rpm\n\n3x\n- Strength 1 (low cadence) 60rpm 2m 82% 60rpm\n- Threshold 92rpm 1m 95-100% 92rpm\n- Recovery 2m 55%\n\nMain Set\n- Strength 4 (low cadence) 60rpm 2m 82% 60rpm\n- Threshold 4 92rpm 1m 95-100% 92rpm\n- Cruise 88rpm 23m 65-75% 88rpm\n\nCooldown\n- Fantastic work, Pedromfsilva7! Enjoy the recovery 6m ramp 65-45%\n\n[Weekly Plan - Build \u00b7 type:enduranceWithStrength]"
+      "description": "Warmup\n- Hey Pedromfsilva7! Endurance and strength await 6m ramp 45-75% 85rpm\n\nMain Set\n- Endurance 88rpm 14m 65-75% 88rpm\n\n3x\n- Strength 1 (low cadence) 60rpm 1m 82% 60rpm\n- Threshold 92rpm 35s 95-100% 92rpm\n- Recovery 1m 55%\n\nMain Set\n- Strength 4 (low cadence) 60rpm 1m 82% 60rpm\n- Threshold 4 92rpm 35s 95-100% 92rpm\n- Cruise 88rpm 14m 65-75% 88rpm\n\nCooldown\n- Fantastic work, Pedromfsilva7! Enjoy the recovery 4m ramp 65-45%\n\n[Weekly Plan - Build \u00b7 type:enduranceWithStrength]"
     },
     {
       "id": 143390684,
@@ -826,13 +840,13 @@
       "name": "IntervalCoach - Progressive Aerobic",
       "type": "WORKOUT",
       "sport_type": "Ride",
-      "planned_tss": 60,
-      "duration_hours": 1.3,
-      "duration_formatted": "1h18m",
+      "planned_tss": 37,
+      "duration_hours": 0.8,
+      "duration_formatted": "48m",
       "workout_summary": null,
       "has_terrain": false,
       "start_time": "09:00",
-      "description": "Warmup\n- Hey Pedromfsilva7! Progressive aerobic session awaits 9m ramp 45-75% 85rpm\n\nMain Set\n- Low 85rpm 21m 65% 85rpm\n- Mid 88rpm 21m 69% 88rpm\n- Upper 90rpm 21m 73% 90rpm\n\nCooldown\n- Fantastic work, enjoy the cool down 6m ramp 65-45%\n\n[Weekly Plan - Build \u00b7 type:enduranceProgressive]"
+      "description": "Warmup\n- Hey Pedromfsilva7! Progressive aerobic session awaits 5m ramp 45-75% 85rpm\n\nMain Set\n- Low 85rpm 13m 65% 85rpm\n- Mid 88rpm 13m 69% 88rpm\n- Upper 90rpm 13m 73% 90rpm\n\nCooldown\n- Fantastic work, enjoy the cool down 4m ramp 65-45%\n\n[Weekly Plan - Build \u00b7 type:enduranceProgressive]"
     },
     {
       "id": 143390696,
@@ -840,13 +854,13 @@
       "name": "IntervalCoach - Endurance + Tempo Pushes",
       "type": "WORKOUT",
       "sport_type": "Ride",
-      "planned_tss": 71,
-      "duration_hours": 1.43,
-      "duration_formatted": "1h26m",
-      "workout_summary": "10m @240W | 5\u00d79m @280W / 3m rec | 9m @280W | 7m @220W",
+      "planned_tss": 41,
+      "duration_hours": 0.83,
+      "duration_formatted": "50m",
+      "workout_summary": "6m @240W | 5\u00d75m @280W / 2m rec | 5m @280W | 4m @220W",
       "has_terrain": false,
       "start_time": "09:00",
-      "description": "Warmup\n- Hey Pedromfsilva7! Endurance and tempo awaits 10m ramp 45-75% 85rpm\n\nMain Set\n5x\n- Endurance 88rpm 9m 65-75% 88rpm\n- Tempo 90rpm 3m 76-82% 90rpm\n\nRecovery\n- Endurance 88rpm 9m 65-75% 88rpm\n\nCooldown\n- Fantastic work, spin easy now 7m ramp 65-45%\n\n[Weekly Plan - Build \u00b7 type:enduranceWithTempo]"
+      "description": "Warmup\n- Hey Pedromfsilva7! Endurance and tempo awaits 6m ramp 45-75% 85rpm\n\nMain Set\n5x\n- Endurance 88rpm 5m 65-75% 88rpm\n- Tempo 90rpm 2m 76-82% 90rpm\n\nMain Set\n- Endurance 88rpm 5m 65-75% 88rpm\n\nCooldown\n- Fantastic work, spin easy now 4m ramp 65-45%\n\n[Weekly Plan - Build \u00b7 type:enduranceWithTempo]"
     },
     {
       "id": 145615888,
@@ -868,16 +882,16 @@
       "name": "IntervalCoach - Aerobic Progression",
       "type": "WORKOUT",
       "sport_type": "Ride",
-      "planned_tss": 66,
-      "duration_hours": 1.1,
-      "duration_formatted": "1h6m",
+      "planned_tss": 40,
+      "duration_hours": 0.67,
+      "duration_formatted": "40m",
       "workout_summary": null,
       "has_terrain": false,
       "start_time": "09:00",
-      "description_preview": "Warmup\n- Hey Pedromfsilva7! A steady progression ride awaits 7m ramp 45-80% 85rpm\nMain Set"
+      "description_preview": "Warmup\n- Hey Pedromfsilva7! A steady progression ride awaits 4m ramp 45-80% 85rpm\nMain Set"
     },
     {
-      "id": 158927355,
+      "id": 161872043,
       "date": "2026-12-09",
       "name": "IntervalCoach - Core Stability",
       "type": "WORKOUT",
@@ -889,6 +903,20 @@
       "has_terrain": false,
       "start_time": "09:00",
       "description_preview": "Core Stability\nCore exercises to improve stability, posture, and power transfer\n1. Plank: 5 sets \u00d7 45-60 sec (Keep body in straight line, engage glutes) [Rest: 30 sec]"
+    },
+    {
+      "id": 161870130,
+      "date": "2026-12-10",
+      "name": "IntervalCoach - Cyclist Strength",
+      "type": "WORKOUT",
+      "sport_type": "WeightTraining",
+      "planned_tss": 8,
+      "duration_hours": 0.67,
+      "duration_formatted": "40m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "09:00",
+      "description_preview": "Cyclist Strength\nLeg power and core stability for cycling performance\n1. Squat: 4 sets \u00d7 8-10 reps (Heavy if available, focus on power) [Rest: 90 sec]"
     },
     {
       "id": 145616272,
@@ -905,18 +933,18 @@
       "description_preview": "Warmup\n- Hey Pedromfsilva7! A steady endurance ride awaits 8m ramp 45-80% 85rpm\nMain Set"
     },
     {
-      "id": 145616382,
+      "id": 161872044,
       "date": "2026-12-12",
-      "name": "IntervalCoach - Fat Max Endurance",
+      "name": "IntervalCoach - Full Body Functional",
       "type": "WORKOUT",
-      "sport_type": "Ride",
-      "planned_tss": 48,
-      "duration_hours": 1.1,
-      "duration_formatted": "1h6m",
+      "sport_type": "WeightTraining",
+      "planned_tss": 9,
+      "duration_hours": 0.75,
+      "duration_formatted": "45m",
       "workout_summary": null,
       "has_terrain": false,
       "start_time": "09:00",
-      "description_preview": "Warmup\n- Hey Pedromfsilva7! Steady Fat Max ride ahead 9m ramp 45-80% 85rpm\nMain Set"
+      "description_preview": "Full Body Functional\nBalanced full-body workout for overall athletic development\n1. Squat: 3 sets \u00d7 12 reps (Bodyweight or goblet squat) [Rest: 60 sec]"
     },
     {
       "id": 145616432,
@@ -960,9 +988,23 @@
       "description_preview": "Warmup\n- Hey Pedromfsilva7! Two focused FTP efforts ahead 320s ramp 45-80% 85rpm\nMain Set"
     },
     {
-      "id": 158927360,
+      "id": 161872045,
       "date": "2026-12-16",
-      "name": "IntervalCoach - Upper Body & Back",
+      "name": "IntervalCoach - Cyclist Strength",
+      "type": "WORKOUT",
+      "sport_type": "WeightTraining",
+      "planned_tss": 8,
+      "duration_hours": 0.67,
+      "duration_formatted": "40m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "09:00",
+      "description_preview": "Cyclist Strength\nLeg power and core stability for cycling performance\n1. Squat: 4 sets \u00d7 8-10 reps (Heavy if available, focus on power) [Rest: 90 sec]"
+    },
+    {
+      "id": 161870146,
+      "date": "2026-12-17",
+      "name": "IntervalCoach - Core Stability",
       "type": "WORKOUT",
       "sport_type": "WeightTraining",
       "planned_tss": 9,
@@ -971,18 +1013,18 @@
       "workout_summary": null,
       "has_terrain": false,
       "start_time": "09:00",
-      "description_preview": "Upper Body & Back\nUpper back, shoulders and trunk for posture on the bike and arm drive on the run\n1. Single-Arm Dumbbell Row: 3 sets \u00d7 8-10 reps each side (Hand and knee on a bench, pull the elbow to the hip, no twisting) [Rest: 60 sec]"
+      "description_preview": "Core Stability\nCore exercises to improve stability, posture, and power transfer\n1. Plank: 5 sets \u00d7 45-60 sec (Keep body in straight line, engage glutes) [Rest: 30 sec]"
     },
     {
       "id": 147909698,
       "date": "2026-12-18",
-      "name": "IntervalCoach - 3x11 Steady Sweet Spot",
+      "name": "IntervalCoach - 3x7 Steady Sweet Spot",
       "type": "WORKOUT",
       "sport_type": "Ride",
-      "planned_tss": 89,
-      "duration_hours": 1.49,
-      "duration_formatted": "1h29m9s",
-      "workout_summary": "8m58s @250W | 45s @344W | 22s @220W | 45s @344W | 22s @220W | 15m @296W | 3\u00d711m @348W / 3m44s rec | 7m29s @226W",
+      "planned_tss": 55,
+      "duration_hours": 0.9,
+      "duration_formatted": "54m14s",
+      "workout_summary": "5m @250W | 45s @344W | 22s @220W | 45s @344W | 22s @220W | 9m @296W | 3\u00d77m @348W / 2m rec | 4m @226W",
       "has_terrain": false,
       "start_time": "09:00"
     },
@@ -1005,10 +1047,10 @@
       "name": "IntervalCoach - Cadence Endurance",
       "type": "WORKOUT",
       "sport_type": "Ride",
-      "planned_tss": 134,
-      "duration_hours": 2.52,
-      "duration_formatted": "2h31m",
-      "workout_summary": "9m @250W | 17\u00d74m @296W / 4m rec | 6m @226W",
+      "planned_tss": 68,
+      "duration_hours": 1.28,
+      "duration_formatted": "1h17m",
+      "workout_summary": "5m @250W | 17\u00d72m @296W / 2m rec | 4m @226W",
       "has_terrain": false,
       "start_time": "09:00"
     },
@@ -1067,6 +1109,20 @@
       "start_time": "09:00"
     },
     {
+      "id": 161870192,
+      "date": "2026-12-27",
+      "name": "IntervalCoach - Steady Endurance",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 32,
+      "duration_hours": 0.65,
+      "duration_formatted": "39m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "09:00",
+      "description_preview": "Warmup\n- 6m ramp 45-68% 85rpm\nMain Set"
+    },
+    {
       "id": 153100660,
       "date": "2026-12-28",
       "name": "IntervalCoach - Lower Body Strength",
@@ -1095,18 +1151,32 @@
       "description_preview": "Warmup\n- 9m ramp 45-80% 85rpm\nMain Set"
     },
     {
-      "id": 158927372,
+      "id": 161872049,
       "date": "2026-12-30",
       "name": "IntervalCoach - Upper Body & Back",
       "type": "WORKOUT",
       "sport_type": "WeightTraining",
-      "planned_tss": 9,
-      "duration_hours": 0.75,
-      "duration_formatted": "45m",
+      "planned_tss": 8,
+      "duration_hours": 0.67,
+      "duration_formatted": "40m",
       "workout_summary": null,
       "has_terrain": false,
       "start_time": "09:00",
       "description_preview": "Upper Body & Back\nUpper back, shoulders and trunk for posture on the bike and arm drive on the run\n1. Single-Arm Dumbbell Row: 3 sets \u00d7 8-10 reps each side (Hand and knee on a bench, pull the elbow to the hip, no twisting) [Rest: 60 sec]"
+    },
+    {
+      "id": 161870200,
+      "date": "2026-12-31",
+      "name": "IntervalCoach - Cyclist Strength",
+      "type": "WORKOUT",
+      "sport_type": "WeightTraining",
+      "planned_tss": 8,
+      "duration_hours": 0.67,
+      "duration_formatted": "40m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "09:00",
+      "description_preview": "Cyclist Strength\nLeg power and core stability for cycling performance\n1. Squat: 4 sets \u00d7 8-10 reps (Heavy if available, focus on power) [Rest: 90 sec]"
     },
     {
       "id": 153100926,
@@ -1120,20 +1190,6 @@
       "workout_summary": "11m @250W | 3\u00d710m @296W / 3m59s rec | 10m @296W | 7m11s @226W",
       "has_terrain": false,
       "start_time": "09:00"
-    },
-    {
-      "id": 153101023,
-      "date": "2027-01-02",
-      "name": "IntervalCoach - Endurance Strength Blocks",
-      "type": "WORKOUT",
-      "sport_type": "Ride",
-      "planned_tss": 62,
-      "duration_hours": 1.13,
-      "duration_formatted": "1h7m53s",
-      "workout_summary": null,
-      "has_terrain": false,
-      "start_time": "09:00",
-      "description_preview": "Warmup\n- 11m ramp 45-80% 85rpm\nMain Set"
     },
     {
       "id": 153101069,
@@ -1169,18 +1225,32 @@
       "name": "IntervalCoach - Progressive Tempo",
       "type": "WORKOUT",
       "sport_type": "Ride",
-      "planned_tss": 59,
-      "duration_hours": 1.06,
-      "duration_formatted": "1h3m20s",
+      "planned_tss": 33,
+      "duration_hours": 0.6,
+      "duration_formatted": "36m",
       "workout_summary": null,
       "has_terrain": false,
       "start_time": "09:00",
-      "description_preview": "Warmup\n- 566s ramp 45-80% 85rpm\nMain Set"
+      "description_preview": "Warmup\n- 6m ramp 45-80% 85rpm\nMain Set"
     },
     {
-      "id": 158927378,
+      "id": 161872051,
       "date": "2027-01-06",
       "name": "IntervalCoach - Upper Body & Back",
+      "type": "WORKOUT",
+      "sport_type": "WeightTraining",
+      "planned_tss": 8,
+      "duration_hours": 0.67,
+      "duration_formatted": "40m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "09:00",
+      "description_preview": "Upper Body & Back\nUpper back, shoulders and trunk for posture on the bike and arm drive on the run\n1. Single-Arm Dumbbell Row: 3 sets \u00d7 8-10 reps each side (Hand and knee on a bench, pull the elbow to the hip, no twisting) [Rest: 60 sec]"
+    },
+    {
+      "id": 161870203,
+      "date": "2027-01-07",
+      "name": "IntervalCoach - Lower Body Strength",
       "type": "WORKOUT",
       "sport_type": "WeightTraining",
       "planned_tss": 9,
@@ -1189,7 +1259,7 @@
       "workout_summary": null,
       "has_terrain": false,
       "start_time": "09:00",
-      "description_preview": "Upper Body & Back\nUpper back, shoulders and trunk for posture on the bike and arm drive on the run\n1. Single-Arm Dumbbell Row: 3 sets \u00d7 8-10 reps each side (Hand and knee on a bench, pull the elbow to the hip, no twisting) [Rest: 60 sec]"
+      "description_preview": "Lower Body Strength\nLeg strength for cycling power and running economy\n1. Goblet Squat: 3 sets \u00d7 12 reps (Weight at chest, sit back into heels) [Rest: 60 sec]"
     },
     {
       "id": 156002243,
@@ -1206,19 +1276,6 @@
       "description_preview": "Warmup\n- 11m ramp 45-80% 85rpm\nMain Set"
     },
     {
-      "id": 156002309,
-      "date": "2027-01-09",
-      "name": "IntervalCoach - Cadence Endurance",
-      "type": "WORKOUT",
-      "sport_type": "Ride",
-      "planned_tss": 54,
-      "duration_hours": 1.06,
-      "duration_formatted": "1h3m19s",
-      "workout_summary": "9m17s @250W | 4\u00d75m4s @296W / 5m4s rec | 6m45s @296W | 6m45s @226W",
-      "has_terrain": false,
-      "start_time": "09:00"
-    },
-    {
       "id": 156002368,
       "date": "2027-01-10",
       "name": "IntervalCoach - Endurance Pickups",
@@ -1233,12 +1290,12 @@
     }
   ],
   "workout_summary_stats": {
-    "attempted": 23,
-    "success": 10,
-    "patternA": 9,
+    "attempted": 21,
+    "success": 9,
+    "patternA": 8,
     "patternB": 1,
-    "bail_no_workout_doc": 11,
-    "bail_no_match": 13
+    "bail_no_workout_doc": 17,
+    "bail_no_match": 12
   },
   "weekly_summary": {
     "total_training_hours": 0.0,
