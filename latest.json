@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-02T10:58:44.221207",
+    "last_updated": "2026-12-03T13:14:40.138423",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.112"
@@ -133,7 +133,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": 21.4
+        "value": 20.9
       }
     },
     "signal_summary": {
@@ -156,7 +156,7 @@
   "history": {
     "available": true,
     "last_generated": "2026-10-18",
-    "age_days": 45,
+    "age_days": 46,
     "total_months": 33,
     "history_confidence": "high"
   },
@@ -169,17 +169,17 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 21.43,
+      "ctl": 20.93,
       "atl": 0.02,
-      "tsb": 21.41,
-      "ramp_rate": -3.89,
+      "tsb": 20.91,
+      "ramp_rate": -3.8,
       "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
     },
     "thresholds": {
-      "eftp": 363.9,
-      "w_prime": 30719,
+      "eftp": 363.5,
+      "w_prime": 30688,
       "w_prime_kj": 30.7,
-      "p_max": 1107,
+      "p_max": 1106,
       "vo2max": null,
       "sports": {
         "cycling": {
@@ -353,12 +353,12 @@
       "power_curve_delta": {
         "window_days": 28,
         "current_window": {
-          "start": "2026-11-05",
-          "end": "2026-12-02"
+          "start": "2026-11-06",
+          "end": "2026-12-03"
         },
         "previous_window": {
-          "start": "2026-10-08",
-          "end": "2026-11-04"
+          "start": "2026-10-09",
+          "end": "2026-11-05"
         },
         "anchors": null,
         "rotation_index": null,
@@ -367,12 +367,12 @@
       "hr_curve_delta": {
         "window_days": 28,
         "current_window": {
-          "start": "2026-11-05",
-          "end": "2026-12-02"
+          "start": "2026-11-06",
+          "end": "2026-12-03"
         },
         "previous_window": {
-          "start": "2026-10-08",
-          "end": "2026-11-04"
+          "start": "2026-10-09",
+          "end": "2026-11-05"
         },
         "anchors": null,
         "rotation_index": null,
@@ -382,22 +382,23 @@
         "note": "No sustainability data available.",
         "window": {
           "days": 42,
-          "start": "2026-10-22",
-          "end": "2026-12-02"
+          "start": "2026-10-23",
+          "end": "2026-12-03"
         }
       },
       "dfa_a1_profile": null
     },
     "consistency_index": 0.0,
     "consistency_details": {
-      "planned_days": 4,
+      "planned_days": 5,
       "completed_days": 0,
       "matched_days": 0,
       "planned_dates": [
         "2026-11-28",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ],
       "completed_dates": []
     },
@@ -414,12 +415,12 @@
         },
         "stream_2": {
           "planned_tss_delta": null,
-          "hard_sessions_planned": 5,
+          "hard_sessions_planned": 4,
           "current_week_hard_days_completed": 0,
-          "current_week_hard_days_total": 5,
+          "current_week_hard_days_total": 4,
           "race_proximity": null,
           "next_week_load": null,
-          "plan_coverage_current_week": 5.0,
+          "plan_coverage_current_week": 4.0,
           "plan_coverage_next_week": 7.0
         },
         "data_quality": "good",
@@ -447,19 +448,19 @@
       "benchmark_percentage": null,
       "seasonal_expected": null
     },
-    "eftp": 363.9,
-    "w_prime": 30719,
+    "eftp": 363.5,
+    "w_prime": 30688,
     "w_prime_kj": 30.7,
-    "p_max": 1107,
+    "p_max": 1106,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-02T10:58:44.219823",
+    "calculation_timestamp": "2026-12-03T13:14:40.137623",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 0,
       "activities_7d": 0,
       "activities_28d": 0,
-      "planned_workouts_7d": 4,
+      "planned_workouts_7d": 5,
       "ftp_history_days": {
         "indoor": 0,
         "outdoor": 0
@@ -468,48 +469,6 @@
   },
   "recent_activities": [],
   "wellness_data": [
-    {
-      "date": "2026-11-26",
-      "weight_kg": null,
-      "display": {
-        "weight": null
-      },
-      "resting_hr": null,
-      "hrv_rmssd": null,
-      "hrv_sdnn": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
-      "sleep_quality": null,
-      "sleep_score": null,
-      "mental_energy": null,
-      "avg_sleeping_hr": null,
-      "vo2max": null,
-      "fatigue": null,
-      "soreness": null,
-      "stress": null,
-      "mood": null,
-      "motivation": null,
-      "injury": null,
-      "hydration": null,
-      "spO2": null,
-      "blood_glucose": null,
-      "systolic": null,
-      "diastolic": null,
-      "baevsky_si": null,
-      "lactate": null,
-      "respiration": null,
-      "body_fat_pct": null,
-      "abdomen_cm": null,
-      "steps": null,
-      "hydration_volume_l": null,
-      "kcal_consumed": null,
-      "carbohydrates_g": null,
-      "protein_g": null,
-      "fat_g": null,
-      "menstrual_phase": null,
-      "menstrual_phase_predicted": null,
-      "readiness": null
-    },
     {
       "date": "2026-11-27",
       "weight_kg": null,
@@ -761,23 +720,51 @@
       "menstrual_phase": null,
       "menstrual_phase_predicted": null,
       "readiness": null
+    },
+    {
+      "date": "2026-12-03",
+      "weight_kg": null,
+      "display": {
+        "weight": null
+      },
+      "resting_hr": null,
+      "hrv_rmssd": null,
+      "hrv_sdnn": null,
+      "sleep_hours": null,
+      "sleep_formatted": null,
+      "sleep_quality": null,
+      "sleep_score": null,
+      "mental_energy": null,
+      "avg_sleeping_hr": null,
+      "vo2max": null,
+      "fatigue": null,
+      "soreness": null,
+      "stress": null,
+      "mood": null,
+      "motivation": null,
+      "injury": null,
+      "hydration": null,
+      "spO2": null,
+      "blood_glucose": null,
+      "systolic": null,
+      "diastolic": null,
+      "baevsky_si": null,
+      "lactate": null,
+      "respiration": null,
+      "body_fat_pct": null,
+      "abdomen_cm": null,
+      "steps": null,
+      "hydration_volume_l": null,
+      "kcal_consumed": null,
+      "carbohydrates_g": null,
+      "protein_g": null,
+      "fat_g": null,
+      "menstrual_phase": null,
+      "menstrual_phase_predicted": null,
+      "readiness": null
     }
   ],
   "planned_workouts": [
-    {
-      "id": 158927350,
-      "date": "2026-12-02",
-      "name": "IntervalCoach - Upper Body & Back",
-      "type": "WORKOUT",
-      "sport_type": "WeightTraining",
-      "planned_tss": 9,
-      "duration_hours": 0.75,
-      "duration_formatted": "45m",
-      "workout_summary": null,
-      "has_terrain": false,
-      "start_time": "09:00",
-      "description": "Upper Body & Back\n\nUpper back, shoulders and trunk for posture on the bike and arm drive on the run\n\n1. Single-Arm Dumbbell Row: 3 sets \u00d7 8-10 reps each side (Hand and knee on a bench, pull the elbow to the hip, no twisting) [Rest: 60 sec]\n2. Push-ups: 3 sets \u00d7 8-12 reps (Modify on knees if needed) [Rest: 60 sec]\n3. Band Face Pull: 3 sets \u00d7 12-15 reps (Band at face height, pull towards the eyes with elbows high, squeeze the shoulder blades) [Rest: 45 sec]\n4. Pallof Press: 3 sets \u00d7 10 reps each side (Band at chest height, press and hold, resist rotation) [Rest: 30 sec]\n5. Farmers Carry: 3 sets \u00d7 40 sec (Heavy dumbbells at your sides, walk tall with shoulders down and back) [Rest: 60 sec]\n6. Prone Y-T-W Raises: 2 sets \u00d7 8 reps each position (Lie face down, light weights or bodyweight) [Rest: 30 sec]\n7. Back Extension: 2 sets \u00d7 12 reps (Slow and controlled, stop when your body is in a straight line) [Rest: 30 sec]\n8. Open Book Rotation: 2 sets \u00d7 8 reps each side (Lie on your side with knees bent, open the top arm and follow it with your eyes) [Rest: 15 sec]\n\nBuild phase: increase weight, lower reps (6-10) for strength gains.\n\n[Duration: ~40 min]\n[Exercises \u00b7 singleArmRow 3x8-10 side rest 60 sec \u00b7 pushUps 3x8-12 rest 60 sec \u00b7 bandFacePull 3x12-15 rest 45 sec \u00b7 pallofPress 3x10 side rest 30 sec \u00b7 farmersCarry 3x40 sec rest 60 sec \u00b7 ytwRaises 2x8 rest 30 sec \u00b7 backExtension 2x12 rest 30 sec \u00b7 openBook 2x8 side rest 15 sec]\n\n[Weekly Plan - Build \u00b7 type:upper-body-endurance-athlete \u00b7 v:1]"
-    },
     {
       "id": 161872042,
       "date": "2026-12-03",
@@ -888,7 +875,7 @@
       "workout_summary": null,
       "has_terrain": false,
       "start_time": "09:00",
-      "description_preview": "Cyclist Strength\nLeg power and core stability for cycling performance\n1. Squat: 4 sets \u00d7 8-10 reps (Heavy if available, focus on power) [Rest: 90 sec]"
+      "description": "Cyclist Strength\n\nLeg power and core stability for cycling performance\n\n1. Squat: 4 sets \u00d7 8-10 reps (Heavy if available, focus on power) [Rest: 90 sec]\n2. Leg Press (or Wall Sit): 3 sets \u00d7 12 reps (or 3 x 45 sec) [Rest: 60 sec]\n3. Romanian Deadlift: 3 sets \u00d7 10 reps (Focus on hamstrings) [Rest: 60 sec]\n4. Single Leg Press or Lunge: 3 sets \u00d7 10 reps each leg (Address imbalances) [Rest: 45 sec]\n5. Plank: 3 sets \u00d7 60 sec [Rest: 30 sec]\n6. Back Extension: 3 sets \u00d7 12 reps (For aero position endurance) [Rest: 30 sec]\n\nBuild phase: increase weight, lower reps (6-10) for strength gains.\n\n[Duration: ~40 min]\n[Exercises \u00b7 squat 4x8-10 rest 90 sec \u00b7 legPress 3x12 rest 60 sec \u00b7 romanianDeadlift 3x10 rest 60 sec \u00b7 singleLegPress 3x10 side rest 45 sec \u00b7 plank 3x60 sec rest 30 sec \u00b7 backExtension 3x12 rest 30 sec]\n\n[Weekly Plan - Build \u00b7 type:cyclist-specific \u00b7 v:1]"
     },
     {
       "id": 145616272,
@@ -1300,6 +1287,20 @@
       "workout_summary": "7m @200W | 3\u00d74m @216W / 4m rec | 4m @216W | 5m @216W | 5m @200W",
       "has_terrain": false,
       "start_time": "09:00"
+    },
+    {
+      "id": 161870279,
+      "date": "2027-01-14",
+      "name": "IntervalCoach - Core Stability",
+      "type": "WORKOUT",
+      "sport_type": "WeightTraining",
+      "planned_tss": 9,
+      "duration_hours": 0.75,
+      "duration_formatted": "45m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "09:00",
+      "description_preview": "Core Stability\nCore exercises to improve stability, posture, and power transfer\n1. Plank: 5 sets \u00d7 45-60 sec (Keep body in straight line, engage glutes) [Rest: 30 sec]"
     }
   ],
   "workout_summary_stats": {
