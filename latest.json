@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-15T23:53:02.236417",
+    "last_updated": "2026-12-16T11:15:20.990638",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.112"
@@ -133,7 +133,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": 15.7
+        "value": 15.4
       }
     },
     "signal_summary": {
@@ -156,7 +156,7 @@
   "history": {
     "available": true,
     "last_generated": "2026-10-18",
-    "age_days": 58,
+    "age_days": 59,
     "total_months": 33,
     "history_confidence": "high"
   },
@@ -169,17 +169,17 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 15.73,
+      "ctl": 15.36,
       "atl": 0.0,
-      "tsb": 15.73,
-      "ramp_rate": -2.85,
-      "fitness_source": "From Intervals.icu API (reflects completed workouts)"
+      "tsb": 15.36,
+      "ramp_rate": -2.79,
+      "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
     },
     "thresholds": {
-      "eftp": 359.2,
-      "w_prime": 30322,
+      "eftp": 358.8,
+      "w_prime": 30292,
       "w_prime_kj": 30.3,
-      "p_max": 1093,
+      "p_max": 1092,
       "vo2max": null,
       "sports": {
         "cycling": {
@@ -353,12 +353,12 @@
       "power_curve_delta": {
         "window_days": 28,
         "current_window": {
-          "start": "2026-11-18",
-          "end": "2026-12-15"
+          "start": "2026-11-19",
+          "end": "2026-12-16"
         },
         "previous_window": {
-          "start": "2026-10-21",
-          "end": "2026-11-17"
+          "start": "2026-10-22",
+          "end": "2026-11-18"
         },
         "anchors": null,
         "rotation_index": null,
@@ -367,12 +367,12 @@
       "hr_curve_delta": {
         "window_days": 28,
         "current_window": {
-          "start": "2026-11-18",
-          "end": "2026-12-15"
+          "start": "2026-11-19",
+          "end": "2026-12-16"
         },
         "previous_window": {
-          "start": "2026-10-21",
-          "end": "2026-11-17"
+          "start": "2026-10-22",
+          "end": "2026-11-18"
         },
         "anchors": null,
         "rotation_index": null,
@@ -382,8 +382,8 @@
         "note": "No sustainability data available.",
         "window": {
           "days": 42,
-          "start": "2026-11-04",
-          "end": "2026-12-15"
+          "start": "2026-11-05",
+          "end": "2026-12-16"
         }
       },
       "dfa_a1_profile": null
@@ -394,11 +394,11 @@
       "completed_days": 0,
       "matched_days": 0,
       "planned_dates": [
-        "2026-12-09",
         "2026-12-10",
         "2026-12-11",
         "2026-12-12",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-16"
       ],
       "completed_dates": []
     },
@@ -448,13 +448,13 @@
       "benchmark_percentage": null,
       "seasonal_expected": null
     },
-    "eftp": 359.2,
-    "w_prime": 30322,
+    "eftp": 358.8,
+    "w_prime": 30292,
     "w_prime_kj": 30.3,
-    "p_max": 1093,
+    "p_max": 1092,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-15T23:53:02.235605",
+    "calculation_timestamp": "2026-12-16T11:15:20.989855",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 0,
@@ -469,48 +469,6 @@
   },
   "recent_activities": [],
   "wellness_data": [
-    {
-      "date": "2026-12-09",
-      "weight_kg": null,
-      "display": {
-        "weight": null
-      },
-      "resting_hr": null,
-      "hrv_rmssd": null,
-      "hrv_sdnn": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
-      "sleep_quality": null,
-      "sleep_score": null,
-      "mental_energy": null,
-      "avg_sleeping_hr": null,
-      "vo2max": null,
-      "fatigue": null,
-      "soreness": null,
-      "stress": null,
-      "mood": null,
-      "motivation": null,
-      "injury": null,
-      "hydration": null,
-      "spO2": null,
-      "blood_glucose": null,
-      "systolic": null,
-      "diastolic": null,
-      "baevsky_si": null,
-      "lactate": null,
-      "respiration": null,
-      "body_fat_pct": null,
-      "abdomen_cm": null,
-      "steps": null,
-      "hydration_volume_l": null,
-      "kcal_consumed": null,
-      "carbohydrates_g": null,
-      "protein_g": null,
-      "fat_g": null,
-      "menstrual_phase": null,
-      "menstrual_phase_predicted": null,
-      "readiness": null
-    },
     {
       "date": "2026-12-10",
       "weight_kg": null,
@@ -762,6 +720,48 @@
       "menstrual_phase": null,
       "menstrual_phase_predicted": null,
       "readiness": null
+    },
+    {
+      "date": "2026-12-16",
+      "weight_kg": null,
+      "display": {
+        "weight": null
+      },
+      "resting_hr": null,
+      "hrv_rmssd": null,
+      "hrv_sdnn": null,
+      "sleep_hours": null,
+      "sleep_formatted": null,
+      "sleep_quality": null,
+      "sleep_score": null,
+      "mental_energy": null,
+      "avg_sleeping_hr": null,
+      "vo2max": null,
+      "fatigue": null,
+      "soreness": null,
+      "stress": null,
+      "mood": null,
+      "motivation": null,
+      "injury": null,
+      "hydration": null,
+      "spO2": null,
+      "blood_glucose": null,
+      "systolic": null,
+      "diastolic": null,
+      "baevsky_si": null,
+      "lactate": null,
+      "respiration": null,
+      "body_fat_pct": null,
+      "abdomen_cm": null,
+      "steps": null,
+      "hydration_volume_l": null,
+      "kcal_consumed": null,
+      "carbohydrates_g": null,
+      "protein_g": null,
+      "fat_g": null,
+      "menstrual_phase": null,
+      "menstrual_phase_predicted": null,
+      "readiness": null
     }
   ],
   "planned_workouts": [
@@ -860,7 +860,8 @@
       "duration_formatted": "35m",
       "workout_summary": "5m @204W | 4\u00d74m @266W / 1m30s rec | 4m @266W | 4m @204W",
       "has_terrain": false,
-      "start_time": "09:00"
+      "start_time": "09:00",
+      "description": "Warmup\n- 5m ramp 162-245w 85rpm\n\nMain Set\n4x\n- Endurance 88rpm 4m 245-288w 88rpm\n- Pickup 92rpm 1m30 288w 92rpm\n\nMain Set\n- Endurance 88rpm 4m 245-288w 88rpm\n\nCooldown\n- 4m ramp 245-162w\n\n[Weekly Plan - Recovery \u00b7 type:enduranceWithPickups \u00b7 v:1]\n\n[Watts @ FTP 360]"
     },
     {
       "id": 150442033,
@@ -1218,6 +1219,20 @@
       "has_terrain": false,
       "start_time": "09:00",
       "description_preview": "Warmup\n- 5m ramp 163-246w 85rpm\nMain Set"
+    },
+    {
+      "id": 164802715,
+      "date": "2027-01-27",
+      "name": "IntervalCoach - Lower Body Strength",
+      "type": "WORKOUT",
+      "sport_type": "WeightTraining",
+      "planned_tss": 9,
+      "duration_hours": 0.75,
+      "duration_formatted": "45m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "09:00",
+      "description_preview": "Lower Body Strength\nLeg strength for cycling power and running economy\n1. Goblet Squat: 3 sets \u00d7 12 reps (Weight at chest, sit back into heels) [Rest: 60 sec]"
     }
   ],
   "workout_summary_stats": {
@@ -1225,7 +1240,7 @@
     "success": 10,
     "patternA": 9,
     "patternB": 1,
-    "bail_no_workout_doc": 11,
+    "bail_no_workout_doc": 12,
     "bail_no_match": 12
   },
   "weekly_summary": {
