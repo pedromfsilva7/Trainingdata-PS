@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-18T23:29:30.170080",
+    "last_updated": "2026-12-19T02:32:29.059750",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.112"
@@ -133,7 +133,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": 14.6
+        "value": 9.2
       }
     },
     "signal_summary": {
@@ -156,7 +156,7 @@
   "history": {
     "available": true,
     "last_generated": "2026-10-18",
-    "age_days": 61,
+    "age_days": 62,
     "total_months": 33,
     "history_confidence": "high"
   },
@@ -169,17 +169,17 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 14.64,
-      "atl": 0.0,
-      "tsb": 14.64,
-      "ramp_rate": -2.66,
+      "ctl": 15.56,
+      "atl": 6.35,
+      "tsb": 9.21,
+      "ramp_rate": -1.33,
       "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
     },
     "thresholds": {
-      "eftp": 358.1,
-      "w_prime": 30231,
+      "eftp": 357.7,
+      "w_prime": 30201,
       "w_prime_kj": 30.2,
-      "p_max": 1090,
+      "p_max": 1089,
       "vo2max": null,
       "sports": {
         "cycling": {
@@ -353,12 +353,12 @@
       "power_curve_delta": {
         "window_days": 28,
         "current_window": {
-          "start": "2026-11-21",
-          "end": "2026-12-18"
+          "start": "2026-11-22",
+          "end": "2026-12-19"
         },
         "previous_window": {
-          "start": "2026-10-24",
-          "end": "2026-11-20"
+          "start": "2026-10-25",
+          "end": "2026-11-21"
         },
         "anchors": null,
         "rotation_index": null,
@@ -367,12 +367,12 @@
       "hr_curve_delta": {
         "window_days": 28,
         "current_window": {
-          "start": "2026-11-21",
-          "end": "2026-12-18"
+          "start": "2026-11-22",
+          "end": "2026-12-19"
         },
         "previous_window": {
-          "start": "2026-10-24",
-          "end": "2026-11-20"
+          "start": "2026-10-25",
+          "end": "2026-11-21"
         },
         "anchors": null,
         "rotation_index": null,
@@ -382,8 +382,8 @@
         "note": "No sustainability data available.",
         "window": {
           "days": 42,
-          "start": "2026-11-07",
-          "end": "2026-12-18"
+          "start": "2026-11-08",
+          "end": "2026-12-19"
         }
       },
       "dfa_a1_profile": null
@@ -394,10 +394,10 @@
       "completed_days": 0,
       "matched_days": 0,
       "planned_dates": [
-        "2026-12-12",
         "2026-12-14",
         "2026-12-16",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
       "completed_dates": []
     },
@@ -414,12 +414,12 @@
         },
         "stream_2": {
           "planned_tss_delta": null,
-          "hard_sessions_planned": 3,
+          "hard_sessions_planned": 2,
           "current_week_hard_days_completed": 0,
-          "current_week_hard_days_total": 3,
+          "current_week_hard_days_total": 2,
           "race_proximity": null,
           "next_week_load": null,
-          "plan_coverage_current_week": 3.0,
+          "plan_coverage_current_week": 2.0,
           "plan_coverage_next_week": 5.0
         },
         "data_quality": "good",
@@ -447,13 +447,13 @@
       "benchmark_percentage": null,
       "seasonal_expected": null
     },
-    "eftp": 358.1,
-    "w_prime": 30231,
+    "eftp": 357.7,
+    "w_prime": 30201,
     "w_prime_kj": 30.2,
-    "p_max": 1090,
+    "p_max": 1089,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-18T23:29:30.169252",
+    "calculation_timestamp": "2026-12-19T02:32:29.058889",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 0,
@@ -468,48 +468,6 @@
   },
   "recent_activities": [],
   "wellness_data": [
-    {
-      "date": "2026-12-12",
-      "weight_kg": null,
-      "display": {
-        "weight": null
-      },
-      "resting_hr": null,
-      "hrv_rmssd": null,
-      "hrv_sdnn": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
-      "sleep_quality": null,
-      "sleep_score": null,
-      "mental_energy": null,
-      "avg_sleeping_hr": null,
-      "vo2max": null,
-      "fatigue": null,
-      "soreness": null,
-      "stress": null,
-      "mood": null,
-      "motivation": null,
-      "injury": null,
-      "hydration": null,
-      "spO2": null,
-      "blood_glucose": null,
-      "systolic": null,
-      "diastolic": null,
-      "baevsky_si": null,
-      "lactate": null,
-      "respiration": null,
-      "body_fat_pct": null,
-      "abdomen_cm": null,
-      "steps": null,
-      "hydration_volume_l": null,
-      "kcal_consumed": null,
-      "carbohydrates_g": null,
-      "protein_g": null,
-      "fat_g": null,
-      "menstrual_phase": null,
-      "menstrual_phase_predicted": null,
-      "readiness": null
-    },
     {
       "date": "2026-12-13",
       "weight_kg": null,
@@ -761,23 +719,51 @@
       "menstrual_phase": null,
       "menstrual_phase_predicted": null,
       "readiness": null
+    },
+    {
+      "date": "2026-12-19",
+      "weight_kg": null,
+      "display": {
+        "weight": null
+      },
+      "resting_hr": null,
+      "hrv_rmssd": null,
+      "hrv_sdnn": null,
+      "sleep_hours": null,
+      "sleep_formatted": null,
+      "sleep_quality": null,
+      "sleep_score": null,
+      "mental_energy": null,
+      "avg_sleeping_hr": null,
+      "vo2max": null,
+      "fatigue": null,
+      "soreness": null,
+      "stress": null,
+      "mood": null,
+      "motivation": null,
+      "injury": null,
+      "hydration": null,
+      "spO2": null,
+      "blood_glucose": null,
+      "systolic": null,
+      "diastolic": null,
+      "baevsky_si": null,
+      "lactate": null,
+      "respiration": null,
+      "body_fat_pct": null,
+      "abdomen_cm": null,
+      "steps": null,
+      "hydration_volume_l": null,
+      "kcal_consumed": null,
+      "carbohydrates_g": null,
+      "protein_g": null,
+      "fat_g": null,
+      "menstrual_phase": null,
+      "menstrual_phase_predicted": null,
+      "readiness": null
     }
   ],
   "planned_workouts": [
-    {
-      "id": 147909698,
-      "date": "2026-12-18",
-      "name": "IntervalCoach - 3x7 Steady Sweet Spot",
-      "type": "WORKOUT",
-      "sport_type": "Ride",
-      "planned_tss": 55,
-      "duration_hours": 0.9,
-      "duration_formatted": "54m14s",
-      "workout_summary": "5m @250W | 45s @344W | 22s @220W | 45s @344W | 22s @220W | 9m @296W | 3\u00d77m @348W / 2m rec | 4m @226W",
-      "has_terrain": false,
-      "start_time": "09:00",
-      "description": "Warmup\n- Hey Pedromfsilva7! Steady-state ride ahead 5m ramp 45-80% 85rpm\n- Primer 1 45s 86% 90rpm\n- Primer recovery 22s 55%\n- Primer 2 45s 86% 90rpm\n- Primer recovery 22s 55%\n\nMain Set\n- Endurance 85rpm 9m 68-80% 85rpm\n- Sweet Spot 1 90rpm 7m 84-90% 90rpm\n- Recovery 2m 55%\n- Sweet Spot 2 90rpm 7m 84-90% 90rpm\n- Recovery 2m 55%\n- Sweet Spot 3 90rpm 7m 84-90% 90rpm\n- Endurance 85rpm 9m 68-80% 85rpm\n\nCooldown\n- Excellent work, enjoy the easy spin 4m ramp 68-45%\n\n[Weekly Plan - Build \u00b7 type:sweetSpotSteady]"
-    },
     {
       "id": 164804471,
       "date": "2026-12-19",
@@ -859,7 +845,8 @@
       "duration_formatted": "50m",
       "workout_summary": "8m @250W | 4\u00d76m @296W / 1m rec | 9m @296W | 5m @226W",
       "has_terrain": false,
-      "start_time": "09:00"
+      "start_time": "09:00",
+      "description": "Warmup\n- 8m ramp 45-80% 85rpm\n\nMain Set\n4x\n- Endurance 88rpm 6m 68-80% 88rpm\n- Spin-Up 110rpm 1m 80% 110rpm\n\nRecovery\n- Endurance 88rpm 9m 68-80% 88rpm\n\nCooldown\n- 5m ramp 68-45%\n\n\n[Weekly Plan - Recovery \u00b7 type:enduranceSpinUps]"
     },
     {
       "id": 161870192,
@@ -1232,13 +1219,26 @@
       "has_terrain": false,
       "start_time": "09:00",
       "description_preview": "Warmup\n- 9m ramp 163-246w 85rpm\nMain Set"
+    },
+    {
+      "id": 167941349,
+      "date": "2027-01-30",
+      "name": "IntervalCoach - 5x4 Endurance Pickups",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 22,
+      "duration_hours": 0.5,
+      "duration_formatted": "30m",
+      "workout_summary": "4m @204W | 4\u00d74m @266W / 1m15s rec | 4m @266W | 1m @204W",
+      "has_terrain": false,
+      "start_time": "09:00"
     }
   ],
   "workout_summary_stats": {
     "attempted": 22,
     "success": 10,
-    "patternA": 9,
-    "patternB": 1,
+    "patternA": 10,
+    "patternB": 0,
     "bail_no_workout_doc": 12,
     "bail_no_match": 12
   },
