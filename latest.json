@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-22T21:29:30.628673",
+    "last_updated": "2026-12-23T01:40:26.073431",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.112"
@@ -133,7 +133,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": 13.3
+        "value": 13.0
       }
     },
     "signal_summary": {
@@ -156,7 +156,7 @@
   "history": {
     "available": true,
     "last_generated": "2026-10-18",
-    "age_days": 65,
+    "age_days": 66,
     "total_months": 33,
     "history_confidence": "high"
   },
@@ -169,17 +169,17 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 13.31,
+      "ctl": 13.0,
       "atl": 0.0,
-      "tsb": 13.31,
-      "ramp_rate": -2.41,
-      "fitness_source": "From Intervals.icu API (reflects completed workouts)"
+      "tsb": 13.0,
+      "ramp_rate": -2.36,
+      "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
     },
     "thresholds": {
-      "eftp": 356.7,
-      "w_prime": 30111,
+      "eftp": 356.3,
+      "w_prime": 30080,
       "w_prime_kj": 30.1,
-      "p_max": 1085,
+      "p_max": 1084,
       "vo2max": null,
       "sports": {
         "cycling": {
@@ -353,12 +353,12 @@
       "power_curve_delta": {
         "window_days": 28,
         "current_window": {
-          "start": "2026-11-25",
-          "end": "2026-12-22"
+          "start": "2026-11-26",
+          "end": "2026-12-23"
         },
         "previous_window": {
-          "start": "2026-10-28",
-          "end": "2026-11-24"
+          "start": "2026-10-29",
+          "end": "2026-11-25"
         },
         "anchors": null,
         "rotation_index": null,
@@ -367,12 +367,12 @@
       "hr_curve_delta": {
         "window_days": 28,
         "current_window": {
-          "start": "2026-11-25",
-          "end": "2026-12-22"
+          "start": "2026-11-26",
+          "end": "2026-12-23"
         },
         "previous_window": {
-          "start": "2026-10-28",
-          "end": "2026-11-24"
+          "start": "2026-10-29",
+          "end": "2026-11-25"
         },
         "anchors": null,
         "rotation_index": null,
@@ -382,8 +382,8 @@
         "note": "No sustainability data available.",
         "window": {
           "days": 42,
-          "start": "2026-11-11",
-          "end": "2026-12-22"
+          "start": "2026-11-12",
+          "end": "2026-12-23"
         }
       },
       "dfa_a1_profile": null
@@ -394,11 +394,11 @@
       "completed_days": 0,
       "matched_days": 0,
       "planned_dates": [
-        "2026-12-16",
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-23"
       ],
       "completed_dates": []
     },
@@ -448,13 +448,13 @@
       "benchmark_percentage": null,
       "seasonal_expected": null
     },
-    "eftp": 356.7,
-    "w_prime": 30111,
+    "eftp": 356.3,
+    "w_prime": 30080,
     "w_prime_kj": 30.1,
-    "p_max": 1085,
+    "p_max": 1084,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-22T21:29:30.627610",
+    "calculation_timestamp": "2026-12-23T01:40:26.072591",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 0,
@@ -469,48 +469,6 @@
   },
   "recent_activities": [],
   "wellness_data": [
-    {
-      "date": "2026-12-16",
-      "weight_kg": null,
-      "display": {
-        "weight": null
-      },
-      "resting_hr": null,
-      "hrv_rmssd": null,
-      "hrv_sdnn": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
-      "sleep_quality": null,
-      "sleep_score": null,
-      "mental_energy": null,
-      "avg_sleeping_hr": null,
-      "vo2max": null,
-      "fatigue": null,
-      "soreness": null,
-      "stress": null,
-      "mood": null,
-      "motivation": null,
-      "injury": null,
-      "hydration": null,
-      "spO2": null,
-      "blood_glucose": null,
-      "systolic": null,
-      "diastolic": null,
-      "baevsky_si": null,
-      "lactate": null,
-      "respiration": null,
-      "body_fat_pct": null,
-      "abdomen_cm": null,
-      "steps": null,
-      "hydration_volume_l": null,
-      "kcal_consumed": null,
-      "carbohydrates_g": null,
-      "protein_g": null,
-      "fat_g": null,
-      "menstrual_phase": null,
-      "menstrual_phase_predicted": null,
-      "readiness": null
-    },
     {
       "date": "2026-12-17",
       "weight_kg": null,
@@ -762,6 +720,48 @@
       "menstrual_phase": null,
       "menstrual_phase_predicted": null,
       "readiness": null
+    },
+    {
+      "date": "2026-12-23",
+      "weight_kg": null,
+      "display": {
+        "weight": null
+      },
+      "resting_hr": null,
+      "hrv_rmssd": null,
+      "hrv_sdnn": null,
+      "sleep_hours": null,
+      "sleep_formatted": null,
+      "sleep_quality": null,
+      "sleep_score": null,
+      "mental_energy": null,
+      "avg_sleeping_hr": null,
+      "vo2max": null,
+      "fatigue": null,
+      "soreness": null,
+      "stress": null,
+      "mood": null,
+      "motivation": null,
+      "injury": null,
+      "hydration": null,
+      "spO2": null,
+      "blood_glucose": null,
+      "systolic": null,
+      "diastolic": null,
+      "baevsky_si": null,
+      "lactate": null,
+      "respiration": null,
+      "body_fat_pct": null,
+      "abdomen_cm": null,
+      "steps": null,
+      "hydration_volume_l": null,
+      "kcal_consumed": null,
+      "carbohydrates_g": null,
+      "protein_g": null,
+      "fat_g": null,
+      "menstrual_phase": null,
+      "menstrual_phase_predicted": null,
+      "readiness": null
     }
   ],
   "planned_workouts": [
@@ -833,7 +833,7 @@
       "workout_summary": null,
       "has_terrain": false,
       "start_time": "09:00",
-      "description_preview": "Upper Body & Back\nUpper back, shoulders and trunk for posture on the bike and arm drive on the run\n1. Single-Arm Dumbbell Row: 3 sets \u00d7 8-10 reps each side (Hand and knee on a bench, pull the elbow to the hip, no twisting) [Rest: 60 sec]"
+      "description": "Upper Body & Back\n\nUpper back, shoulders and trunk for posture on the bike and arm drive on the run\n\n1. Single-Arm Dumbbell Row: 3 sets \u00d7 8-10 reps each side (Hand and knee on a bench, pull the elbow to the hip, no twisting) [Rest: 60 sec]\n2. Push-ups: 3 sets \u00d7 8-12 reps (Modify on knees if needed) [Rest: 60 sec]\n3. Band Face Pull: 3 sets \u00d7 12-15 reps both arms (Band at face height, pull towards the eyes with elbows high, squeeze the shoulder blades) [Rest: 45 sec]\n4. Pallof Press: 3 sets \u00d7 10 reps each side (Band at chest height, press and hold, resist rotation) [Rest: 30 sec]\n5. Farmers Carry: 3 sets \u00d7 40 sec (Heavy dumbbells at your sides, walk tall with shoulders down and back) [Rest: 60 sec]\n6. Prone Y-T-W Raises: 2 sets \u00d7 8 reps each position, both arms (Lie face down, light weights or bodyweight) [Rest: 30 sec]\n7. Back Extension: 2 sets \u00d7 12 reps (Slow and controlled, stop when your body is in a straight line) [Rest: 30 sec]\n8. Open Book Rotation: 2 sets \u00d7 8 reps each side (Lie on your side with knees bent, open the top arm and follow it with your eyes) [Rest: 15 sec]\n\nBuild phase: increase weight, lower reps (6-10) for strength gains.\n\n[Duration: ~40 min]\n[Exercises \u00b7 singleArmRow 3x8-10 side rest 60 sec \u00b7 pushUps 3x8-12 rest 60 sec \u00b7 bandFacePull 3x12-15 rest 45 sec \u00b7 pallofPress 3x10 side rest 30 sec \u00b7 farmersCarry 3x40 sec rest 60 sec \u00b7 ytwRaises 2x8 rest 30 sec \u00b7 backExtension 2x12 rest 30 sec \u00b7 openBook 2x8 side rest 15 sec]\n\n[Weekly Plan - Build \u00b7 type:upper-body-endurance-athlete \u00b7 v:1]"
     },
     {
       "id": 172293357,
@@ -1206,6 +1206,20 @@
       "has_terrain": false,
       "start_time": "09:00",
       "description_preview": "Full Body Functional\nBalanced full-body workout for overall athletic development\n1. Squat: 3 sets \u00d7 12 reps (Bodyweight or goblet squat) [Rest: 60 sec]"
+    },
+    {
+      "id": 167941419,
+      "date": "2027-02-03",
+      "name": "IntervalCoach - Upper Body & Back",
+      "type": "WORKOUT",
+      "sport_type": "WeightTraining",
+      "planned_tss": 8,
+      "duration_hours": 0.67,
+      "duration_formatted": "40m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "09:00",
+      "description_preview": "Upper Body & Back\nUpper back, shoulders and trunk for posture on the bike and arm drive on the run\n1. Single-Arm Dumbbell Row: 3 sets \u00d7 8-10 reps each side (Hand and knee on a bench, pull the elbow to the hip, no twisting) [Rest: 60 sec]"
     }
   ],
   "workout_summary_stats": {
@@ -1213,7 +1227,7 @@
     "success": 7,
     "patternA": 7,
     "patternB": 0,
-    "bail_no_workout_doc": 14,
+    "bail_no_workout_doc": 15,
     "bail_no_match": 11
   },
   "weekly_summary": {
